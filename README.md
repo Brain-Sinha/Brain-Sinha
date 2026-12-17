@@ -1,4 +1,4 @@
-# Hi, I'm Sinha Arnav Amardeep Divya 👋
+# Hi, I'm Arnav Amardeep Sinha 👋
 
 Computer Engineering student with an interest in software development, algorithms, and building practical solutions.
 
