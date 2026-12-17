@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Sinha Arnav Amardeep Divya 👋
 
-<!--
-**Brain-Sinha/Brain-Sinha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Engineering student with an interest in software development, algorithms, and building practical solutions.
 
-Here are some ideas to get you started:
+## About me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 Currently learning programming, data structures, and software development
+- 🛠️ Interested in turning ideas into useful, maintainable projects
+- 🤝 Open to learning, collaboration, and meaningful project opportunities
+- 🎯 My goal is to grow through consistent practice and open-source contribution
+
+## GitHub
+
+I am starting my GitHub journey and using this profile to document what I build and learn.
+
+## Tech goals
+
+- Strengthen core programming fundamentals
+- Build a portfolio of real projects
+- Improve Git, testing, and documentation skills
+- Contribute to open-source projects
+
+Thanks for visiting my profile!
